@@ -1,0 +1,201 @@
+body {
+	margin: 0.25vw 5%;
+	font: 0.9vw "Times New Roman", serif;
+}
+
+.Header {
+	margin-bottom: 0.5vw;
+	padding: 0.4vw 1vw;
+	border: 1px solid #ccc;
+	border-radius: 0.25vw;
+	text-align: center;
+	font-size: 0;
+}
+
+.Hidden,
+.Menu,
+.Search {
+	display: inline-block;
+	vertical-align: middle;
+	width: 30%;
+}
+
+.Hidden {
+	height: 1px;
+	margin: 0;
+}
+
+.Menu,
+.Search {
+	font-size: 0.9vw;
+	white-space: nowrap;
+}
+
+.Menu {
+	width: 40%;
+}
+
+.MenuItem {
+	display: inline-block;
+	padding: 0.5vw 1vw;
+	border-radius: 0.25vw;
+	color: #2196f3;
+	text-decoration: none;
+}
+
+.MenuItem:hover {
+	background: #e3f2fd;
+}
+
+.MenuItem.Active,
+.SearchButton {
+	background: #2196f3;
+	color: white;
+}
+
+.Search {
+	text-align: right;
+}
+
+.SearchInput {
+	width: 9vw;
+}
+
+.SearchInput,
+.SearchButton {
+	height: 1vw;
+	font-size: 0.7vw;
+	vertical-align: middle;
+}
+
+.SearchButton {
+	padding: 0 0.25vw;
+	border: 0;
+	border-radius: 0.25vw;
+	cursor: pointer;
+}
+
+.Mosaic,
+.Cards {
+	font-size: 0;
+}
+
+.Mosaic {
+	margin: 0 0.25%;
+}
+
+.MosaicLeft,
+.MosaicRight,
+.Card {
+	display: inline-block;
+	vertical-align: top;
+}
+
+.MosaicLeft {
+	width: 67%;
+}
+
+.MosaicRight {
+	width: 33%;
+}
+
+.Tile,
+.CardImg,
+.FeatureImage {
+	display: block;
+	object-fit: cover;
+}
+
+.Tile,
+.FeatureImage {
+	width: 100%;
+}
+
+.TileBig {
+	height: 8vw;
+}
+
+.TileSmall,
+.CardImg {
+	height: 4vw;
+}
+
+.Cards {
+	margin: 0.5vw 5.5%;
+	text-align-last: justify;
+}
+
+.Card {
+	width: 12.5%;
+	padding: 0.4vw;
+	border: 1px solid #ffe0a3;
+	border-radius: 1vw;
+	font-size: 0.8vw;
+	text-align: center;
+	text-align-last: center;
+}
+
+.CardImg {
+	width: 40%;
+	margin: 0 auto;
+}
+
+.CardText,
+.Footer p {
+	margin: 0;
+}
+
+.CardTitle {
+	margin: 0.25vw 0 0;
+	font-size: inherit;
+}
+
+.Feature {
+	width: 60%;
+	margin: 0 auto;
+	padding: 1vw 1.5% 0.5vw;
+	border-radius: 2vw;
+	background: #ffdfab;
+	text-align: center;
+}
+
+.FeatureTitle {
+	margin: 0 0 1vw;
+	font-size: 1vw;
+}
+
+.FeatureText {
+	margin: 0 3%;
+	font-size: 0.8vw;
+	text-align: justify;
+	line-height: 1.3;
+}
+
+.FeatureText p {
+	margin: 0 0 0.5vw;
+	padding-bottom: 0.25vw;
+	border-bottom: 1px solid #8fa4b3;
+}
+
+.FeatureImage {
+	height: 7vw;
+	border-radius: 2vw;
+}
+
+.FeatureMore {
+	margin: 0.5vw 0 0;
+	text-align: right;
+}
+
+.FeatureMore a {
+	color: inherit;
+}
+
+.Footer {
+	margin-top: 1vw;
+	padding: 0.5vw;
+	border-top: 1px solid #ccc;
+	color: #555;
+	font-size: 0.8vw;
+	text-align: center;
+}

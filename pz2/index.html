@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Блюда мира — главная</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header class="Header">
+			<h1 class="Hidden">Блюда мира</h1>
+			<nav class="Menu">
+				<a class="MenuItem Active" href="index.html">Главная</a>
+				<a class="MenuItem" href="borsch.html">Борщ</a>
+				<a class="MenuItem" href="table.html">Таблица блюд</a>
+				<a class="MenuItem" href="borsch.html">Блюдо дня</a>
+			</nav>
+			<div class="Search">
+				<input class="SearchInput" type="search" name="q" placeholder="Найти блюдо" aria-label="Поиск блюда">
+				<button class="SearchButton" type="submit">Поиск</button>
+			</div>
+		</header>
+
+		<div class="Mosaic">
+			<div class="MosaicLeft">
+				<img class="Tile TileBig" src="img/pizza.jpg" alt="Пицца Маргарита">
+				<img class="Tile TileBig" src="img/sushi.jpg" alt="Суши">
+			</div>
+			<div class="MosaicRight">
+				<img class="Tile TileSmall" src="img/tiramisu.jpg" alt="Тирамису">
+				<img class="Tile TileBig" src="img/borsch.jpg" alt="Борщ">
+				<img class="Tile TileSmall" src="img/khachapuri.jpg" alt="Хачапури по-аджарски">
+			</div>
+		</div>
+
+		<div class="Cards">
+			<div class="Card">
+				<img class="CardImg" src="img/borsch.jpg" alt="Борщ">
+				<h2 class="CardTitle">Борщ</h2>
+				<p class="CardText">Суп со свёклой <a href="borsch.html">...</a></p>
+			</div>
+			<div class="Card">
+				<img class="CardImg" src="img/pizza.jpg" alt="Пицца Маргарита">
+				<h2 class="CardTitle">Пицца</h2>
+				<p class="CardText">Неаполь, 1889 <a href="table.html">...</a></p>
+			</div>
+			<div class="Card">
+				<img class="CardImg" src="img/sushi.jpg" alt="Суши">
+				<h2 class="CardTitle">Суши</h2>
+				<p class="CardText">Рис и рыба <a href="table.html">...</a></p>
+			</div>
+		</div>
+
+		<article class="Feature" id="DishOfDay">
+			<h2 class="FeatureTitle">Блюдо дня: борщ</h2>
+			<div class="FeatureText">
+				<p>Борщ — густой суп на мясном бульоне со свёклой, капустой и овощами. Свой яркий красный цвет он получает благодаря свёкле, которую тушат отдельно с каплей уксуса.</p>
+				<p>Рецептов борща сотни: на говяжьем бульоне, постный с фасолью и грибами, «зелёный» со щавелем. Подают его со сметаной, зеленью и чесночными пампушками.</p>
+				<p>В 2022 году ЮНЕСКО включило культуру приготовления украинского борща в список нематериального культурного наследия.</p>
+			</div>
+			<img class="FeatureImage" src="img/borsch.jpg" alt="Тарелка борща со сметаной">
+			<p class="FeatureMore"><a href="borsch.html">Подробнее»</a></p>
+		</article>
+
+		<div class="Cards">
+			<div class="Card">
+				<img class="CardImg" src="img/tiramisu.jpg" alt="Тирамису">
+				<h2 class="CardTitle">Тирамису</h2>
+				<p class="CardText">Десерт из Италии <a href="table.html">...</a></p>
+			</div>
+			<div class="Card">
+				<img class="CardImg" src="img/khachapuri.jpg" alt="Хачапури по-аджарски">
+				<h2 class="CardTitle">Хачапури</h2>
+				<p class="CardText">Лодочка с сыром <a href="table.html">...</a></p>
+			</div>
+			<div class="Card">
+				<img class="CardImg" src="img/pizza.jpg" alt="Пицца Маргарита">
+				<h2 class="CardTitle">Маргарита</h2>
+				<p class="CardText">Цвета флага <a href="table.html">...</a></p>
+			</div>
+		</div>
+
+		<footer class="Footer">
+			<p>© 2026 · Блюда мира · студент группы Б9124-09.03.04(6) Мороз М.</p>
+		</footer>
+	</body>
+</html>
